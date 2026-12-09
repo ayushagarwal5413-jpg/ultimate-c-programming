@@ -1,4 +1,4 @@
-//print multiplication of n natural numers in reverse order
+//print multiplication of n natural numbers in reverse order
 #include <stdio.h>
 int main()
 {

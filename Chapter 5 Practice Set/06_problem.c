@@ -6,12 +6,13 @@ int sum(int n)
     {
         return 1;
     }
+    else
     return sum(n-1) + n;
 }
 int main()
 {
 int n=10;
 sum(n);
-printf("The sum of first 10 natural numer is %d" , sum(n-1) + n);
+printf("The sum of first 10 natural number is %d" , sum(n-1) + n);
 return 0;
 }

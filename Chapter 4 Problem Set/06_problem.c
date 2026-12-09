@@ -1,4 +1,4 @@
-// Write a program to find whether a numer is prime or not
+// Write a program to find whether a number is prime or not
 #include <stdio.h>
 int main()
 {

@@ -6,7 +6,7 @@ printf("enter the value of n");
 scanf("%d" , & n);
 do
 {
-    printf("the value of i is %d" , i);
+    printf("the value of i is %d\n" , i);
         i++;
 }
  while (i<n);

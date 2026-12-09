@@ -7,7 +7,7 @@ float c2f(float c)
 }
 int main()
 {
-float c=45;
-c2f(c);
+float x=45;
+c2f(x);
 return 0;
 }

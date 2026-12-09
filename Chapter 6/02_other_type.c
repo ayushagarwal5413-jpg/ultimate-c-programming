@@ -10,7 +10,8 @@ int main()
     printf("the value of i is %p\n" , j); // address of operator  use %
     printf("the value of i is %p\n" , &i); // address of operator  use %
     printf("the value of adress i is %c\n" , *&i); //value at address use *
-    printf("the value of j is %p" , &j); // address of operator  use %
+    printf("the value of j is %p\n" , &j); // address of operator  use %
+        printf("the value of adress i is %c\n" ,i);
     return 0;
 }
 // if i use %d in line 12 it will give ascaii value

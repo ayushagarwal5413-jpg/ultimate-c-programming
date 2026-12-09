@@ -23,7 +23,7 @@ else
 }
 }
 else 
-{printf("may be a leap year");
+{printf("never a leap year");
 }
 return 0;
 }

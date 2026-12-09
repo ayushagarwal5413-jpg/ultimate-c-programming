@@ -1,5 +1,5 @@
 #include <stdio.h>
-int change(int a);
+int change(int );
  int change(int a)
  {
     a=77; //misnomer

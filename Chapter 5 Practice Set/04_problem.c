@@ -8,6 +8,7 @@ int fabonacci(int n)
     {
     return n-1;
 }
+    else
     return (fabonacci(n-1) + fabonacci(n-2));
 }
 int main()

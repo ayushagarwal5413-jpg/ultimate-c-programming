@@ -1,7 +1,6 @@
 #include <stdio.h>
 int main()
-{
-    int marks1 , marks2 , marks3;
+{ int marks1 , marks2 , marks3;
     printf("enter\n" , marks1);
     scanf("%d" , & marks1);
      printf("enter \n" , marks2);
@@ -12,6 +11,8 @@ int main()
     {
         printf("failed in individual subject");
     }
+
+    
 else if((marks1+marks2+marks3)/3.0<40)
 {
     printf("you are failed in total subject");
